@@ -54,7 +54,7 @@ Given a set of numbers, can we see if for any two numbers in the list, if added 
 *   Stop when the array list only has 1 entry left and return false..
 
 
-### Strategy for part 2 - simply see if we cane make the totl out of N entries
+### Strategy for part 2 - simply see if we can make the total out of N entries
 
 *   get the String into a Arraylist ofIntegers
 *   then we work out a list of all the positions in the array - like 0,1,2, ... n 

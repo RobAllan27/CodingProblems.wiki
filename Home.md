@@ -182,3 +182,20 @@ A class that iterates through the string, makes decisions and stores values.
 
 Uses a LinkedList and appends the last value - if a closing bracket is found then it sees if the last elemtns inthe LinkedList can be removed.
 This has test cases additonally -  17 test cases - pretty thorough.
+
+# Project Run Length Encoder
+
+Package - runLengthEncoder
+
+## Problem Overview
+This class (RunLengthEncoder) implements a run length encoder. It takes a string and then iterates through the string. At the first character, it stashes it.
+Then at each of the next character it either sees it is new character - in which case it appends a counters and 
+the character.
+ 
+At the end of the string we have to write out resutls (for the last character type and count) - we do all the other in the loop.
+  
+ The problem calls find simple counters
+ *  Other problems may be if one allows numerics in the input character string and you have more than 9,
+ *  how to differentiate between counters and characters. This could be solved with delimiters - say reserve '_' underscore
+
+ A private boolean allows the delimiter to be run - test cases are currently without the delimiter.

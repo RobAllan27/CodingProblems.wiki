@@ -25,3 +25,5 @@ test4() -assertEquals("3a212c22",myRLencdr.getRunLengthEncoding("aaa11cc22"));
 test5() - assertEquals("8a",myRLencdr.getRunLengthEncoding("aaaaaaaa"));
 test6() - assertEquals("1a1b1c1.1}1_1+",myRLencdr.getRunLengthEncoding("abc.}_+"));
 test7() - assertEquals("2a2b3c1.2}1_1+",myRLencdr.getRunLengthEncoding("aabbccc.}}_+"));
+
+Run Length Encoder Project 

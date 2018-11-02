@@ -26,4 +26,4 @@ test5() - assertEquals("8a",myRLencdr.getRunLengthEncoding("aaaaaaaa"));
 test6() - assertEquals("1a1b1c1.1}1_1+",myRLencdr.getRunLengthEncoding("abc.}_+"));
 test7() - assertEquals("2a2b3c1.2}1_1+",myRLencdr.getRunLengthEncoding("aabbccc.}}_+"));
 
-Run Length Encoder Project 
+Run Length Encoder Project  - see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Run-Length-Encoder)

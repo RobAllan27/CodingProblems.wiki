@@ -19,7 +19,7 @@ Interpreted this as
  *  if there is only 1 positive then return 1 greater
  *  if there are no positive numbers (> 0) then return 0.
 
-Next Integer Solution - see 
+Next Integer Solution -see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Next-Missing-Integer)
 
 #  Project Find If Numbers In Array Sum To Total
 

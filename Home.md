@@ -40,7 +40,7 @@ Given a set of numbers, can we see if for any two numbers in the list, if added 
 * One can assume that N will be smaller that the size of the list.
 * Test cases are included in the package.  
 
-Number Sum to Solution - see here
+Number Sum to Solution - see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem----Find-If-Numbers-In-Array-Sum-To-Total)
 
 # Project Backup Calendar with Increasing Disk Storage
 This project looks to create a backup calendar for a year. The program takes as an input 

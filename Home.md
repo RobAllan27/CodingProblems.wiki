@@ -181,21 +181,13 @@ A class to hold the the tags that were created
 A class that iterates through the string, makes decisions and stores values.
 
 Uses a LinkedList and appends the last value - if a closing bracket is found then it sees if the last elemtns inthe LinkedList can be removed.
-This has test cases additonally -  17 test cases - pretty thorough.
+This has test cases additionally -  17 test cases - pretty thorough.
 
 # Project Run Length Encoder
 
 Package - runLengthEncoder
 
 ## Problem Overview
-This class (RunLengthEncoder) implements a run length encoder. It takes a string and then iterates through the string. At the first character, it stashes it.
-Then at each of the next character it either sees it is new character - in which case it appends a counters and 
-the character.
- 
-At the end of the string we have to write out resutls (for the last character type and count) - we do all the other in the loop.
-  
- The problem calls find simple counters
- *  Other problems may be if one allows numerics in the input character string and you have more than 9,
- *  how to differentiate between counters and characters. This could be solved with delimiters - say reserve '_' underscore
+This project carries out a run length encoding and shows a single character to show the number of  occurences of the following character.  - for example AAABBCCC is 3A2B3C.
 
- A private boolean allows the delimiter to be run - test cases are currently without the delimiter.
+Run Length Encoder Project  - see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Run-Length-Encoder)

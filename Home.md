@@ -79,7 +79,7 @@ Run Length Encoder Project  - see [here](https://github.com/RobAllan27/CodingPro
 
 # Project Subarray Sums to Target
 
-Package - Subarray sums to target
+Package - subarraysumstotarget
 
 Problem Find sub array of integers that sum to a target -  if it does retrun a sub array that matches, if there are no sub arrays that match the target return null.
 

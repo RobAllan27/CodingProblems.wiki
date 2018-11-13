@@ -76,3 +76,11 @@ Package - runLengthEncoder
 This project carries out a run length encoding and shows a single character to show the number of  occurences of the following character.  - for example AAABBCCC is 3A2B3C.
 
 Run Length Encoder Project  - see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Run-Length-Encoder)
+
+# Project Subarray Sums to Target
+
+Package - Subarray sums to target
+
+Problem Find sub array of integers that sum to a target -  if it does retrun a sub array that matches, if there are no sub arrays that match the target return null.
+
+Subarray Sums to Target - see 

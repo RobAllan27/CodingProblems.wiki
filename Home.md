@@ -102,7 +102,7 @@ see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Array-Adder
 
 # Project Attacking Bishops
 
-# Problem overview
+## Problem overview
 
 This problem is about identifying the numbers of notional bishops of a chess board who can be attacked by other bishops.
 
@@ -113,3 +113,13 @@ Iterate cross the board and look for the diagonal cases lft and rights wards (up
 package attackingBishops;
 
 see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Attacking-Bishops)
+
+# Project Efficient Powers
+
+## Problem Overview
+This project looks at how to raise an integer to an integer power effectively. Rather than simple naive multiplication, x * x *x * x ..., if x is raised to a large power, this could be a lot of multiplications
+
+Package
+package efficientpowers;
+
+see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Efficient-Powers)

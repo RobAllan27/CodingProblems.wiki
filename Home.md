@@ -84,3 +84,11 @@ Package - subarraysumstotarget
 Problem Find sub array of integers that sum to a target -  if it does retrun a sub array that matches, if there are no sub arrays that match the target return null.
 
 Subarray Sums to Target - see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Sub-array-sums-to-target)
+
+# Project Array Sum Balances
+
+
+
+Package package arraypartsaddtosum;
+
+see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Array-Adder-Balances)

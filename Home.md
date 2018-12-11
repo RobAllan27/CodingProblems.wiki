@@ -99,3 +99,17 @@ No items are ommitted
 Package package arraypartsaddtosum;
 
 see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Array-Adder-Balances)
+
+# Project Attacking Bishops
+
+# Problem overview
+
+This problem is about identifying the numbers of notional bishops of a chess board who can be attacked by other bishops.
+
+## Approach
+Iterate cross the board and look for the diagonal cases lft and rights wards (upwards) and then count the number of entities above (double it to allow for bothway attacks)
+
+## Package
+package attackingBishops;
+
+see 

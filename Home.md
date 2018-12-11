@@ -112,4 +112,4 @@ Iterate cross the board and look for the diagonal cases lft and rights wards (up
 ## Package
 package attackingBishops;
 
-see 
+see [here](https://github.com/RobAllan27/CodingProblems/wiki/Problem-Attacking-Bishops)

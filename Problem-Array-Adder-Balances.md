@@ -1,8 +1,8 @@
 
 ## Overview
-Array part adder takes an array integers and return true or fale if 
+Array part adder takes an array integers and return true or false if 
 the array can be broken into 2 sets such that 
--	some members are added to from a sum
+-	some members are added to form a sum
 -	remaining members are added and form the same sum
 
 The added members do not have to be contiguous
